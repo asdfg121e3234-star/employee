@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manager Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+    <div id="manager-app">
+        <div id="header"></div>
+        <div id="sidebar"></div>
+        <main>
+            <h2>Manager Dashboard</h2>
+            <section id="project-management">
+                <h3>Projects</h3>
+                <button id="createProjectBtn">Create Project</button>
+                <div id="projectList"></div>
+            </section>
+            <section id="task-management">
+                <h3>Tasks</h3>
+                <button id="assignTaskBtn">Assign Task</button>
+                <div id="taskList"></div>
+            </section>
+            <section id="team-management">
+                <h3>Team</h3>
+                <div id="teamList"></div>
+            </section>
+            <section id="leave-approvals">
+                <h3>Leave Requests</h3>
+                <div id="leaveList"></div>
+            </section>
+        </main>
+    </div>
+    <script src="js/manager.js"></script>
+    <script src="js/utils.js"></script>
+</body>
+</html>

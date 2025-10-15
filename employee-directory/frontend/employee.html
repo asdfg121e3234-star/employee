@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+    <div id="employee-app">
+        <div id="header"></div>
+        <div id="sidebar"></div>
+        <main>
+            <h2>Employee Dashboard</h2>
+            <section id="profile">
+                <h3>My Profile</h3>
+                <div id="profileInfo"></div>
+                <form id="profilePhotoForm" enctype="multipart/form-data">
+                    <input type="file" id="profilePhoto" name="profilePhoto" accept="image/*">
+                    <button type="submit">Upload Photo</button>
+                </form>
+            </section>
+            <section id="tasks">
+                <h3>My Tasks</h3>
+                <div id="myTasks"></div>
+            </section>
+            <section id="attendance">
+                <h3>Attendance</h3>
+                <button id="checkInBtn">Check In</button>
+                <button id="checkOutBtn">Check Out</button>
+                <div id="attendanceStatus"></div>
+            </section>
+            <section id="leaves">
+                <h3>Leave Requests</h3>
+                <form id="leaveForm">
+                    <input type="date" name="startDate" required>
+                    <input type="date" name="endDate" required>
+                    <input type="text" name="reason" placeholder="Reason" required>
+                    <button type="submit">Apply</button>
+                </form>
+                <div id="leaveHistory"></div>
+            </section>
+            <section id="search-employees">
+                <h3>Search Employees</h3>
+                <input type="text" id="searchInput" placeholder="Search by name, skill, etc">
+                <div id="searchResults"></div>
+            </section>
+        </main>
+    </div>
+    <script src="js/employee.js"></script>
+    <script src="js/utils.js"></script>
+</body>
+</html>

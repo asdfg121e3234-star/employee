@@ -1,0 +1,21 @@
+main h2 {
+    margin-top: 0;
+}
+section {
+    background: #fff;
+    margin-bottom: 2em;
+    padding: 1em;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+button {
+    background: #2980b9;
+    color: #fff;
+    border: none;
+    padding: 0.5em 1em;
+    border-radius: 4px;
+    cursor: pointer;
+}
+button:hover {
+    background: #3498db;
+}
