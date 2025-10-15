@@ -5,13 +5,59 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Employee Directory</title>
     <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
-    <div id="app">
-        <h1>Employee Directory</h1>
-        <div id="login-section">
-            <a href="login.html">Login</a>
-        </div>
+    <div class="landing-page">
+        <div class="overlay"></div>
+        <nav class="landing-nav">
+            <div class="logo">
+                <i class="fas fa-users"></i>
+                <span>Employee Directory</span>
+            </div>
+            <div class="nav-links">
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="register.html" class="btn-secondary">Register</a>
+                <a href="login.html" class="btn-primary">Login</a>
+            </div>
+        </nav>
+
+        <main class="hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title">Transform Your Workforce Management</h1>
+                <p class="hero-subtitle">Experience the next generation of employee management with our intelligent directory system. Streamline operations, boost productivity, and create a more connected workplace.</p>
+                <div class="cta-buttons">
+                    <a href="login.html" class="btn-primary">
+                        <i class="fas fa-rocket"></i>
+                        Launch Platform
+                    </a>
+                    <a href="register.html" class="btn-secondary">
+                        <i class="fas fa-user-plus"></i>
+                        Join Now
+                    </a>
+                </div>
+            </div>
+
+            <div class="features-section">
+                <div class="feature-card">
+                    <i class="fas fa-brain"></i>
+                    <h3>Smart Management</h3>
+                    <p>Intelligent workforce organization with AI-powered insights and automated workflows</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-chart-network"></i>
+                    <h3>Real-time Analytics</h3>
+                    <p>Live performance metrics, attendance tracking, and productivity analysis</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-shield-check"></i>
+                    <h3>Secure & Reliable</h3>
+                    <p>Enterprise-grade security with 99.9% uptime guarantee</p>
+                </div>
+            </div>
+        </main>
     </div>
     <script src="js/utils.js"></script>
 </body>

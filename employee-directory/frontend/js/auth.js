@@ -2,6 +2,13 @@ document.getElementById('loginForm').addEventListener('submit', async function(e
     e.preventDefault();
     const username = document.getElementById('username').value;
     const password = document.getElementById('password').value;
+    const role = document.getElementById('role').value;
+
+    if (role === 'admin' && (username !== 'Ihithisham' || password !== 'admin')) {
+        document.getElementById('loginError').textContent = 'Invalid admin credentials';
+        return;
+    }
+
     const res = await fetch('/api/auth/login', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
